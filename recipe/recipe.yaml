@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: splunk-opentelemetry
-  version: 2.14.0
+  version: "2.15.0"
   opentelemetry_api_version: 1.45.2
   opentelemetry_instrumentation_version: 0.66b2
 
@@ -13,7 +13,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/splunk_opentelemetry-${{ version }}.tar.gz
-  sha256: 97616377923d9883250cd36de818cd619d3634b9e6791b1cfae7c326737a26c5
+  sha256: a7b225367aafc33fda80a7fdf6ed38f13cc07fade883b03434888a40522c176f
 
 build:
   number: 0
@@ -42,6 +42,18 @@ requirements:
     - protobuf >=6.33.5
     - requests >=2.33.0
     - wrapt >=2.5.2
+    - opentelemetry-sdk ==1.46.2
+    - opentelemetry-instrumentation-logging ==0.67b2
+    - opentelemetry-configuration ==0.67b2
+    - pyyaml >=5.4
+    - opentelemetry-exporter-otlp-proto-grpc ==1.46.2
+    - opentelemetry-propagator-b3 ==1.46.2
+    - opentelemetry-api ==1.46.2
+    - opentelemetry-semantic-conventions ==0.67b2
+    - opentelemetry-instrumentation-system-metrics ==0.67b2
+    - opentelemetry-exporter-otlp-proto-http ==1.46.2
+    - opentelemetry-exporter-otlp ==1.46.2
+    - opentelemetry-instrumentation ==0.67b2
 tests:
   - python:
       python_version:
